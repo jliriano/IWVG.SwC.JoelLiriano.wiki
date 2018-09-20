@@ -1,0 +1,1 @@
+La clase **DecimalCollection** maneja una colección de valores decimales de tipo `double`.
