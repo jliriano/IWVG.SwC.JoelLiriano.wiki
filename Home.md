@@ -1,4 +1,5 @@
-## Práctica de Software Colaborativo (IWVG.SwC.JoelLiriano)
+## Práctica de Software Colaborativo
+### IWVG.SwC.JoelLiriano
 
 Esta práctica parte de un proyecto ya desarrollado, y se pretende realizar una ampliación del mismo.
 
