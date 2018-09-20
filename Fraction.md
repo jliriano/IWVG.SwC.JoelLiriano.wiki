@@ -1,0 +1,1 @@
+La clase **Fraction** maneja fracciones matemáticas con numerador y denominador de tipo `int`.
