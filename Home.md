@@ -13,40 +13,4 @@ Originalmente, el proyecto constó de cuatro clases:
 El arquitecto debe organizar la información de la Wiki y los tickets para asignar a sus programadores las tareas necesarias para la ampliación del proyecto.
 
 ### Formato del Código
-Emplearemos el formato ofrecido por el IDE (IntelliJ), disponible desde el menú Code > Reformat Code. Para los bloques (métodos, grupos de import, etc) utilizaremos "un espacio por el medio" (doble "Enter"). A continuación se muestra un ejemplo:
-
-```java
-package IWVG.SwC.JoelLiriano;
-
-import java.util.ArrayList;
-import java.util.List;
-
-public class DecimalCollection {
-
-    private List<Double> collection;
-
-    public DecimalCollection() {
-        this.collection = new ArrayList<>();
-    }
-
-    public double higher() {
-        assert collection != null;
-        if (this.collection.isEmpty()) {
-            throw new ArithmeticException("Empty collection");
-        }
-        double higher = Double.NEGATIVE_INFINITY;
-        for (double item : this.collection) {
-            if (item > higher) {
-                higher = item;
-            }
-        }
-        return higher;
-    }
-
-    @Override
-    public String toString() {
-        return "test code block";
-    }
-
-}
-```
+Emplearemos el formato ofrecido por el IDE (IntelliJ), disponible desde el menú Code > Reformat Code. Para los bloques (métodos, grupos de import, etc) utilizaremos "un espacio por el medio" (doble "Enter").
