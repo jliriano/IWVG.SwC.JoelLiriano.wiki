@@ -29,11 +29,6 @@ public class DecimalCollection {
         this.collection = new ArrayList<>();
     }
 
-    @Override
-    public void add(double value) {
-        this.collection.add(value);
-    }
-
     public double higher() {
         assert collection != null;
         if (this.collection.isEmpty()) {
@@ -46,6 +41,11 @@ public class DecimalCollection {
             }
         }
         return higher;
+    }
+
+    @Override
+    public String toString() {
+        return "test code block";
     }
 
 }
